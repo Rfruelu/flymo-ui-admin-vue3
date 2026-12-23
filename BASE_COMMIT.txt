@@ -1,0 +1,4 @@
+repo: https://gitee.com/yudaocode/yudao-ui-admin-vue3
+branch: master
+commit: 4a0b2ad005ec38e5521197d31b6f215108702b73
+commit-date: 2026-11-13
