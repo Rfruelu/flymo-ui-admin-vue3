@@ -40,8 +40,8 @@
 
 <script lang="ts" setup>
 import { computed, onMounted, ref, watch } from 'vue'
-import { resolveNodeOutput } from '@/api/flymoo/launchNodeOutput'
-import type { ImageAssetVO } from '@/api/flymoo/launchNodeOutput'
+import { resolveNodeOutput } from '@/api/flymo/launchNodeOutput'
+import type { ImageAssetVO } from '@/api/flymo/launchNodeOutput'
 
 defineOptions({ name: 'DataReference' })
 

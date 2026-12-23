@@ -3,7 +3,7 @@
  *
  * AI 枚举类
  *
- * 由 /views/ai/utils/constants.ts 迁入公共工具目录，供飞飞牛 AI 生成面板复用。
+ * 由 /views/ai/utils/constants.ts 迁入公共工具目录，供飞牛服装 AI 生成面板复用。
  */
 
 /**

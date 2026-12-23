@@ -3,7 +3,7 @@ import { Layout } from '@/utils/routerHelper'
 const { t } = useI18n()
 /**
  * 仅保留系统运行必需的路由：登录/错误页/个人中心/重定向/内嵌页。
- * 飞飞牛业务菜单与页面由后端 system_menu 动态生成。
+ * 飞牛服装业务菜单与页面由后端 system_menu 动态生成。
  */
 const remainingRouter: AppRouteRecordRaw[] = [
   {
@@ -25,7 +25,7 @@ const remainingRouter: AppRouteRecordRaw[] = [
   },
   {
     path: '/',
-    redirect: '/flymoo/index',
+    redirect: '/flymo/index',
     name: 'Root',
     meta: {
       hidden: true
